@@ -4,36 +4,36 @@
 
 ### Constructors
 
-- [constructor](default.md#constructor)
+- [constructor](#constructor)
 
 ### Methods
 
-- [cmykToRgb](default.md#cmyktorgb)
-- [determineTransparency](default.md#determinetransparency)
-- [generateRandomCmyk](default.md#generaterandomcmyk)
-- [generateRandomHex](default.md#generaterandomhex)
-- [generateRandomHsl](default.md#generaterandomhsl)
-- [generateRandomHsla](default.md#generaterandomhsla)
-- [generateRandomRgb](default.md#generaterandomrgb)
-- [generateRandomRgba](default.md#generaterandomrgba)
-- [hexIsValid](default.md#hexisvalid)
-- [hexToRgb](default.md#hextorgb)
-- [hslToHex](default.md#hsltohex)
-- [hslaToHex](default.md#hslatohex)
-- [isDark](default.md#isdark)
-- [isLight](default.md#islight)
-- [isOpaque](default.md#isopaque)
-- [isTransparent](default.md#istransparent)
-- [rgbToCmyk](default.md#rgbtocmyk)
-- [rgbToHex](default.md#rgbtohex)
-- [rgbaToCmyk](default.md#rgbatocmyk)
-- [rgbaToHex](default.md#rgbatohex)
+- [cmykToRgb](#cmyktorgb)
+- [determineTransparency](#determinetransparency)
+- [generateRandomCmyk](#generaterandomcmyk)
+- [generateRandomHex](#generaterandomhex)
+- [generateRandomHsl](#generaterandomhsl)
+- [generateRandomHsla](#generaterandomhsla)
+- [generateRandomRgb](#generaterandomrgb)
+- [generateRandomRgba](#generaterandomrgba)
+- [hexIsValid](#hexisvalid)
+- [hexToRgb](#hextorgb)
+- [hslToHex](#hsltohex)
+- [hslaToHex](#hslatohex)
+- [isDark](#isdark)
+- [isLight](#islight)
+- [isOpaque](#isopaque)
+- [isTransparent](#istransparent)
+- [rgbToCmyk](#rgbtocmyk)
+- [rgbToHex](#rgbtohex)
+- [rgbaToCmyk](#rgbatocmyk)
+- [rgbaToHex](#rgbatohex)
 
 ## Constructors
 
 ### constructor
 
-• **new default**()
+• **new Color**()
 
 ## Methods
 
