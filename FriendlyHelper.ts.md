@@ -1,96 +1,236 @@
 # Class: FriendlyHelper
 
-## Description
+**`Description`**
 
-This main class is the central endpoint of the Library.
+A Typescript-based standard library with handy little methods like GUID generation, retrieving numbers from strings, and a bunch of other standard methods that usually need to be rewritten for each new project.
 
 ## Table of contents
 
-### References
+### Constructors
 
-- [H](h)
+- [constructor](Helper.md#constructor)
 
-### Classes
+### Properties
 
-- [Helper](classes/Helper.md)
-- [Person](classes/Person.md)
-- [XmlElement](classes/XmlElement.md)
+- [color](Helper.md#color)
+- [email](Helper.md#email)
+- [encryption](Helper.md#encryption)
+- [file](Helper.md#file)
+- [general](Helper.md#general)
+- [guid](Helper.md#guid)
+- [image](Helper.md#image)
+- [info](Helper.md#info)
+- [number](Helper.md#number)
+- [random](Helper.md#random)
+- [string](Helper.md#string)
+- [typechecker](Helper.md#typechecker)
 
-### Type Aliases
+## Constructors
 
-- [PersonProperties](personproperties)
-- [imageType](imagetype)
+### constructor
 
-### Variables
+• **new Helper**()
 
-- [default](default)
+## Properties
 
-## References
+### color
 
-### H
+▪ `Static` `Readonly` **color**: `default`
 
-Renames and re-exports [Helper](classes/Helper.md)
+Color  of friendly helper
 
-## Type Aliases
+**`Memberof`**
 
-### PersonProperties
-
-Ƭ **PersonProperties**: `Object`
-
-Type for the person properties.
-
-**`Export`**
-
-**`Interface`**
-
-PersonProperties
-
-#### Type declaration
-
-| Name | Type |
-| :------ | :------ |
-| `about` | `boolean` \| `undefined` |
-| `address` | `boolean` \| `undefined` |
-| `age` | `boolean` \| `undefined` |
-| `city` | `boolean` \| `undefined` |
-| `company` | `boolean` \| `undefined` |
-| `country` | `boolean` \| `undefined` |
-| `email` | `boolean` \| `undefined` |
-| `firstName` | `boolean` \| `undefined` |
-| `fullName` | `boolean` \| `undefined` |
-| `id` | `boolean` \| `undefined` |
-| `jobTitle` | `boolean` \| `undefined` |
-| `lastName` | `boolean` \| `undefined` |
-| `phone` | `boolean` \| `undefined` |
-| `state` | `boolean` \| `undefined` |
-| `zip` | `boolean` \| `undefined` |
+FriendlyHelper
 
 #### Defined in
 
-[types/personProperties.type.ts:7](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/types/personProperties.type.ts#L7)
+[FriendlyHelper.ts:53](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/FriendlyHelper.ts#L53)
 
 ___
 
-### imageType
+### email
 
-Ƭ **imageType**: ``"image/png"`` \| ``"image/jpeg"`` \| ``"image/gif"`` \| ``"image/bmp"`` \| ``"image/webp"`` \| ``"image/svg+xml"`` \| ``"image/tiff"`` \| ``"image/x-icon"`` \| ``"image/avif"``
+▪ `Static` `Readonly` **email**: `default`
 
-#### Defined in
+Email  of friendly helper
 
-[types/image.type.ts:1](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/types/image.type.ts#L1)
+**`Memberof`**
 
-## Variables
-
-### default
-
-• **default**: `Object`
-
-#### Type declaration
-
-| Name | Type |
-| :------ | :------ |
-| `FriendlyHelper` | typeof [`Helper`](classes/Helper.md) |
+FriendlyHelper
 
 #### Defined in
 
-[FriendlyHelper.ts:119](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/FriendlyHelper.ts#L119)
+[FriendlyHelper.ts:109](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/FriendlyHelper.ts#L109)
+
+___
+
+### encryption
+
+▪ `Static` `Readonly` **encryption**: `default`
+
+Encryption  of friendly helper
+
+**`Memberof`**
+
+FriendlyHelper
+
+#### Defined in
+
+[FriendlyHelper.ts:116](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/FriendlyHelper.ts#L116)
+
+___
+
+### file
+
+▪ `Static` `Readonly` **file**: `default`
+
+File  of friendly helper
+
+**`Memberof`**
+
+FriendlyHelper
+
+#### Defined in
+
+[FriendlyHelper.ts:95](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/FriendlyHelper.ts#L95)
+
+___
+
+### general
+
+▪ `Static` `Readonly` **general**: `default`
+
+General  of friendly helper
+
+**`Memberof`**
+
+FriendlyHelper
+
+#### Defined in
+
+[FriendlyHelper.ts:81](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/FriendlyHelper.ts#L81)
+
+___
+
+### guid
+
+▪ `Static` `Readonly` **guid**: `default`
+
+Guid  of friendly helper
+
+**`Memberof`**
+
+FriendlyHelper
+
+**`Example`**
+
+```
+FriendlyHelper.guid.generate()
+```
+
+#### Defined in
+
+[FriendlyHelper.ts:46](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/FriendlyHelper.ts#L46)
+
+___
+
+### image
+
+▪ `Static` `Readonly` **image**: `default`
+
+Image  of friendly helper
+
+**`Memberof`**
+
+FriendlyHelper
+
+#### Defined in
+
+[FriendlyHelper.ts:102](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/FriendlyHelper.ts#L102)
+
+___
+
+### info
+
+▪ `Static` `Readonly` **info**: `default`
+
+Info  of friendly helper
+
+**`Memberof`**
+
+FriendlyHelper
+
+**`Example`**
+
+```
+FriendlyHelper.info.getInfo()
+```
+
+#### Defined in
+
+[FriendlyHelper.ts:35](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/FriendlyHelper.ts#L35)
+
+___
+
+### number
+
+▪ `Static` `Readonly` **number**: `default`
+
+Number  of friendly helper
+
+**`Memberof`**
+
+FriendlyHelper
+
+#### Defined in
+
+[FriendlyHelper.ts:74](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/FriendlyHelper.ts#L74)
+
+___
+
+### random
+
+▪ `Static` `Readonly` **random**: `default`
+
+Random  of friendly helper
+
+**`Memberof`**
+
+FriendlyHelper
+
+#### Defined in
+
+[FriendlyHelper.ts:60](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/FriendlyHelper.ts#L60)
+
+___
+
+### string
+
+▪ `Static` `Readonly` **string**: `default`
+
+String  of friendly helper
+
+**`Memberof`**
+
+FriendlyHelper
+
+#### Defined in
+
+[FriendlyHelper.ts:67](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/FriendlyHelper.ts#L67)
+
+___
+
+### typechecker
+
+▪ `Static` `Readonly` **typechecker**: `default`
+
+Typechecker  of friendly helper
+
+**`Memberof`**
+
+FriendlyHelper
+
+#### Defined in
+
+[FriendlyHelper.ts:88](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/FriendlyHelper.ts#L88)
