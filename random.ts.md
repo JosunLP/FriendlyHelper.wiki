@@ -930,7 +930,7 @@ Generates person
 ```ts
 generatePerson(); // generates random person with all available properties
 
-generatePerson(['firstName', 'lastName', 'email']); // generates random person with only firstName, lastName and email
+generatePerson({ firstName:true, lastName:true, email:true }); // generates random person with only firstName, lastName and email
 ```
 
 #### Parameters
@@ -963,7 +963,7 @@ Generates person array
 generatePersonArray(5);
 // returns 3 persons with all available properties^
 
-generatePersonArray(5, ['firstName', 'lastName', 'age']);
+generatePersonArray(5, { firstName:true, lastName:true, email:true });
 // returns 3 persons with only firstName, lastName and age properties^
 ```
 
