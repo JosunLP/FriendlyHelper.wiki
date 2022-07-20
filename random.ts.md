@@ -8,146 +8,59 @@
 
 ### Methods
 
-- [Class: default](#class-default)
-  - [Table of contents](#table-of-contents)
-    - [Constructors](#constructors)
-    - [Methods](#methods)
-  - [Constructors](#constructors-1)
-    - [constructor](#constructor)
-  - [Methods](#methods-1)
-    - [generateAge](#generateage)
-      - [Returns](#returns)
-    - [generateArray](#generatearray)
-      - [Parameters](#parameters)
-      - [Returns](#returns-1)
-    - [generateBoolean](#generateboolean)
-      - [Returns](#returns-2)
-    - [generateBooleanArray](#generatebooleanarray)
-      - [Parameters](#parameters-1)
-      - [Returns](#returns-3)
-    - [generateByte](#generatebyte)
-      - [Returns](#returns-4)
-    - [generateBytes](#generatebytes)
-      - [Parameters](#parameters-2)
-      - [Returns](#returns-5)
-    - [generateCity](#generatecity)
-      - [Returns](#returns-6)
-    - [generateCompanyName](#generatecompanyname)
-      - [Returns](#returns-7)
-    - [generateCountry](#generatecountry)
-      - [Returns](#returns-8)
-    - [generateCurrency](#generatecurrency)
-      - [Returns](#returns-9)
-    - [generateDate](#generatedate)
-      - [Parameters](#parameters-3)
-      - [Returns](#returns-10)
-    - [generateDateArray](#generatedatearray)
-      - [Parameters](#parameters-4)
-      - [Returns](#returns-11)
-    - [generateDouble](#generatedouble)
-      - [Returns](#returns-12)
-    - [generateEmail](#generateemail)
-      - [Parameters](#parameters-5)
-      - [Returns](#returns-13)
-    - [generateEmailArray](#generateemailarray)
-      - [Parameters](#parameters-6)
-      - [Returns](#returns-14)
-    - [generateEnum](#generateenum)
-      - [Parameters](#parameters-7)
-      - [Returns](#returns-15)
-    - [generateEnumArray](#generateenumarray)
-      - [Parameters](#parameters-8)
-      - [Returns](#returns-16)
-    - [generateFirstName](#generatefirstname)
-      - [Returns](#returns-17)
-    - [generateFloat](#generatefloat)
-      - [Returns](#returns-18)
-    - [generateFullName](#generatefullname)
-      - [Returns](#returns-19)
-    - [generateGamerName](#generategamername)
-      - [Returns](#returns-20)
-    - [generateGamerNameArray](#generategamernamearray)
-      - [Parameters](#parameters-9)
-      - [Returns](#returns-21)
-    - [generateGamerTag](#generategamertag)
-      - [Returns](#returns-22)
-    - [generateGamerTagArray](#generategamertagarray)
-      - [Parameters](#parameters-10)
-      - [Returns](#returns-23)
-    - [generateJobTitle](#generatejobtitle)
-      - [Returns](#returns-24)
-    - [generateLanguage](#generatelanguage)
-      - [Returns](#returns-25)
-    - [generateLastName](#generatelastname)
-      - [Returns](#returns-26)
-    - [generateLong](#generatelong)
-      - [Returns](#returns-27)
-    - [generateNameArray](#generatenamearray)
-      - [Parameters](#parameters-11)
-      - [Returns](#returns-28)
-    - [generateNumber](#generatenumber)
-      - [Parameters](#parameters-12)
-      - [Returns](#returns-29)
-    - [generateNumberArray](#generatenumberarray)
-      - [Parameters](#parameters-13)
-      - [Returns](#returns-30)
-    - [generateObject](#generateobject)
-      - [Returns](#returns-31)
-    - [generateObjectArray](#generateobjectarray)
-      - [Parameters](#parameters-14)
-      - [Returns](#returns-32)
-    - [generateObjectArrayByJsonTemplate](#generateobjectarraybyjsontemplate)
-      - [Parameters](#parameters-15)
-      - [Returns](#returns-33)
-    - [generateObjectByJsonTemplate](#generateobjectbyjsontemplate)
-      - [Parameters](#parameters-16)
-      - [Returns](#returns-34)
-    - [generatePassword](#generatepassword)
-      - [Parameters](#parameters-17)
-      - [Returns](#returns-35)
-    - [generatePerson](#generateperson)
-      - [Parameters](#parameters-18)
-      - [Returns](#returns-36)
-    - [generatePersonArray](#generatepersonarray)
-      - [Parameters](#parameters-19)
-      - [Returns](#returns-37)
-    - [generatePhoneNumber](#generatephonenumber)
-      - [Returns](#returns-38)
-    - [generateRandomPassword](#generaterandompassword)
-      - [Returns](#returns-39)
-    - [generateShort](#generateshort)
-      - [Returns](#returns-40)
-    - [generateState](#generatestate)
-      - [Returns](#returns-41)
-    - [generateStreet](#generatestreet)
-      - [Returns](#returns-42)
-    - [generateStreetName](#generatestreetname)
-      - [Returns](#returns-43)
-    - [generateStreetNumber](#generatestreetnumber)
-      - [Returns](#returns-44)
-    - [generateString](#generatestring)
-      - [Parameters](#parameters-20)
-      - [Returns](#returns-45)
-    - [generateStringArray](#generatestringarray)
-      - [Parameters](#parameters-21)
-      - [Returns](#returns-46)
-    - [generateStringArrayObejct](#generatestringarrayobejct)
-      - [Parameters](#parameters-22)
-      - [Returns](#returns-47)
-    - [generateText](#generatetext)
-      - [Parameters](#parameters-23)
-      - [Returns](#returns-48)
-    - [generateTextArray](#generatetextarray)
-      - [Parameters](#parameters-24)
-      - [Returns](#returns-49)
-    - [generateWords](#generatewords)
-      - [Parameters](#parameters-25)
-      - [Returns](#returns-50)
-    - [generateWordsArray](#generatewordsarray)
-      - [Parameters](#parameters-26)
-      - [Returns](#returns-51)
-    - [generateZipCode](#generatezipcode)
-      - [Returns](#returns-52)
+- [generateAge](#generateage)
+- [generateArray](#generatearray)
+- [generateBoolean](#generateboolean)
+- [generateBooleanArray](#generatebooleanarray)
+- [generateByte](#generatebyte)
+- [generateBytes](#generatebytes)
+- [generateCity](#generatecity)
+- [generateCompanyName](#generatecompanyname)
+- [generateCountry](#generatecountry)
+- [generateCurrency](#generatecurrency)
+- [generateDate](#generatedate)
+- [generateDateArray](#generatedatearray)
+- [generateDouble](#generatedouble)
+- [generateEmail](#generateemail)
+- [generateEmailArray](#generateemailarray)
+- [generateEnum](#generateenum)
+- [generateEnumArray](#generateenumarray)
+- [generateFirstName](#generatefirstname)
+- [generateFloat](#generatefloat)
+- [generateFullName](#generatefullname)
+- [generateGamerName](#generategamername)
+- [generateGamerNameArray](#generategamernamearray)
+- [generateGamerTag](#generategamertag)
+- [generateGamerTagArray](#generategamertagarray)
+- [generateJobTitle](#generatejobtitle)
+- [generateLanguage](#generatelanguage)
+- [generateLastName](#generatelastname)
+- [generateLong](#generatelong)
+- [generateNameArray](#generatenamearray)
+- [generateNumber](#generatenumber)
+- [generateNumberArray](#generatenumberarray)
+- [generateObject](#generateobject)
+- [generateObjectArray](#generateobjectarray)
+- [generateObjectArrayByJsonTemplate](#generateobjectarraybyjsontemplate)
+- [generateObjectByJsonTemplate](#generateobjectbyjsontemplate)
+- [generatePassword](#generatepassword)
+- [generatePerson](#generateperson)
+- [generatePersonArray](#generatepersonarray)
+- [generatePhoneNumber](#generatephonenumber)
+- [generateRandomPassword](#generaterandompassword)
+- [generateShort](#generateshort)
+- [generateState](#generatestate)
+- [generateStreet](#generatestreet)
+- [generateStreetName](#generatestreetname)
+- [generateStreetNumber](#generatestreetnumber)
+- [generateString](#generatestring)
+- [generateStringArray](#generatestringarray)
+- [generateStringArrayObejct](#generatestringarrayobejct)
+- [generateText](#generatetext)
+- [generateTextArray](#generatetextarray)
+- [generateWord](#generateword)
+- [generateWordArray](#generatewordarray)
+- [generateZipCode](#generatezipcode)
 
 ## Constructors
 
@@ -169,6 +82,10 @@ Generates age
 
 age
 
+#### Defined in
+
+[random.ts:225](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L225)
+
 ___
 
 ### generateArray
@@ -189,6 +106,10 @@ Generates array
 
 array
 
+#### Defined in
+
+[random.ts:491](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L491)
+
 ___
 
 ### generateBoolean
@@ -202,6 +123,10 @@ Generates boolean
 `boolean`
 
 true if boolean
+
+#### Defined in
+
+[random.ts:44](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L44)
 
 ___
 
@@ -223,6 +148,10 @@ Generates boolean array
 
 boolean array
 
+#### Defined in
+
+[random.ts:530](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L530)
+
 ___
 
 ### generateByte
@@ -236,6 +165,10 @@ Generates byte
 `number`
 
 byte
+
+#### Defined in
+
+[random.ts:52](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L52)
 
 ___
 
@@ -257,6 +190,10 @@ Generates bytes
 
 bytes
 
+#### Defined in
+
+[random.ts:61](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L61)
+
 ___
 
 ### generateCity
@@ -270,6 +207,10 @@ Generates city name
 `string`
 
 city name
+
+#### Defined in
+
+[random.ts:241](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L241)
 
 ___
 
@@ -285,6 +226,10 @@ Generates company name
 
 company name
 
+#### Defined in
+
+[random.ts:305](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L305)
+
 ___
 
 ### generateCountry
@@ -299,6 +244,10 @@ Generates country
 
 country
 
+#### Defined in
+
+[random.ts:281](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L281)
+
 ___
 
 ### generateCurrency
@@ -312,6 +261,10 @@ Generates currency
 `string`
 
 currency
+
+#### Defined in
+
+[random.ts:297](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L297)
 
 ___
 
@@ -334,6 +287,10 @@ Generates date
 
 date of date
 
+#### Defined in
+
+[random.ts:107](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L107)
+
 ___
 
 ### generateDateArray
@@ -354,6 +311,10 @@ Generates date array
 
 date array
 
+#### Defined in
+
+[random.ts:543](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L543)
+
 ___
 
 ### generateDouble
@@ -367,6 +328,10 @@ Generates double
 `number`
 
 double
+
+#### Defined in
+
+[random.ts:97](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L97)
 
 ___
 
@@ -397,6 +362,10 @@ generateEmail('Mustermann', 'Max'); // Mustermann.Max@somedomain.lol (with first
 
 email
 
+#### Defined in
+
+[random.ts:147](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L147)
+
 ___
 
 ### generateEmailArray
@@ -417,6 +386,10 @@ Generates email array
 
 email array
 
+#### Defined in
+
+[random.ts:630](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L630)
+
 ___
 
 ### generateEnum
@@ -429,11 +402,11 @@ Generates enum
 
 ```ts
 const enumeration = {
-   'A': 'A',
-   'B': 'B',
-   'C': 'C'
-  };
-  const result = generateEnum(enumeration);
+			'A': 'A',
+			'B': 'B',
+			'C': 'C'
+		};
+		const result = generateEnum(enumeration);
 ```
 
 #### Parameters
@@ -447,6 +420,10 @@ const enumeration = {
 `Enumerator`<`any`\>
 
 enum
+
+#### Defined in
+
+[random.ts:416](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L416)
 
 ___
 
@@ -469,6 +446,10 @@ Generates enum array
 
 enum array
 
+#### Defined in
+
+[random.ts:557](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L557)
+
 ___
 
 ### generateFirstName
@@ -482,6 +463,10 @@ Generates first name
 `string`
 
 first name
+
+#### Defined in
+
+[random.ts:116](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L116)
 
 ___
 
@@ -497,6 +482,10 @@ Generates float
 
 float
 
+#### Defined in
+
+[random.ts:89](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L89)
+
 ___
 
 ### generateFullName
@@ -511,6 +500,10 @@ Generates full name
 
 full name
 
+#### Defined in
+
+[random.ts:132](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L132)
+
 ___
 
 ### generateGamerName
@@ -524,6 +517,10 @@ Generates gamer name
 `string`
 
 gamer name
+
+#### Defined in
+
+[random.ts:209](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L209)
 
 ___
 
@@ -545,6 +542,10 @@ Generates gamer name array
 
 gamer name array
 
+#### Defined in
+
+[random.ts:465](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L465)
+
 ___
 
 ### generateGamerTag
@@ -558,6 +559,10 @@ Generates gamer tag
 `string`
 
 gamer tag
+
+#### Defined in
+
+[random.ts:217](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L217)
 
 ___
 
@@ -579,6 +584,10 @@ Generates gamer tag array
 
 gamer tag array
 
+#### Defined in
+
+[random.ts:452](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L452)
+
 ___
 
 ### generateJobTitle
@@ -592,6 +601,10 @@ Generates job title
 `string`
 
 job title
+
+#### Defined in
+
+[random.ts:313](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L313)
 
 ___
 
@@ -607,6 +620,10 @@ Generates language
 
 language
 
+#### Defined in
+
+[random.ts:289](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L289)
+
 ___
 
 ### generateLastName
@@ -621,6 +638,10 @@ Generates last name
 
 last name
 
+#### Defined in
+
+[random.ts:124](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L124)
+
 ___
 
 ### generateLong
@@ -634,6 +655,10 @@ Generates long
 `number`
 
 long
+
+#### Defined in
+
+[random.ts:81](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L81)
 
 ___
 
@@ -654,6 +679,10 @@ Generates name array
 `string`[]
 
 name array
+
+#### Defined in
+
+[random.ts:478](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L478)
 
 ___
 
@@ -676,6 +705,10 @@ Generates number
 
 number
 
+#### Defined in
+
+[random.ts:36](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L36)
+
 ___
 
 ### generateNumberArray
@@ -696,6 +729,10 @@ Generates number array
 
 number array
 
+#### Defined in
+
+[random.ts:517](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L517)
+
 ___
 
 ### generateObject
@@ -709,6 +746,10 @@ Generates object
 `default`
 
 object
+
+#### Defined in
+
+[random.ts:675](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L675)
 
 ___
 
@@ -729,6 +770,10 @@ Generates object array
 `undefined`[]
 
 object array
+
+#### Defined in
+
+[random.ts:570](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L570)
 
 ___
 
@@ -779,6 +824,10 @@ const objectArray = randomModel.generateObjectArrayByJsonTemplate(10, jsonTempla
 
 object array by json template
 
+#### Defined in
+
+[random.ts:772](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L772)
+
 ___
 
 ### generateObjectByJsonTemplate
@@ -827,6 +876,10 @@ const result = randomModel.generateObjectByJsonTemplate(jsonTemplate);
 
 object by json template
 
+#### Defined in
+
+[random.ts:710](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L710)
+
 ___
 
 ### generatePassword
@@ -860,6 +913,10 @@ generatePassword(10, ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l'
 
 password
 
+#### Defined in
+
+[random.ts:338](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L338)
+
 ___
 
 ### generatePerson
@@ -880,13 +937,17 @@ generatePerson(['firstName', 'lastName', 'email']); // generates random person w
 
 | Name | Type |
 | :------ | :------ |
-| `properties?` | `string`[] |
+| `properties?` | `PersonProperties` |
 
 #### Returns
 
 `default`
 
 person
+
+#### Defined in
+
+[random.ts:390](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L390)
 
 ___
 
@@ -911,13 +972,17 @@ generatePersonArray(5, ['firstName', 'lastName', 'age']);
 | Name | Type |
 | :------ | :------ |
 | `length` | `number` |
-| `properties?` | `string`[] |
+| `properties?` | `PersonProperties` |
 
 #### Returns
 
 `default`[]
 
 person array
+
+#### Defined in
+
+[random.ts:617](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L617)
 
 ___
 
@@ -932,6 +997,10 @@ Generates phone number
 `string`
 
 phone number
+
+#### Defined in
+
+[random.ts:321](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L321)
 
 ___
 
@@ -957,6 +1026,10 @@ generateRandomPassword(); // generates a random password
 
 password string
 
+#### Defined in
+
+[random.ts:376](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L376)
+
 ___
 
 ### generateShort
@@ -970,6 +1043,10 @@ Generates short
 `number`
 
 short
+
+#### Defined in
+
+[random.ts:73](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L73)
 
 ___
 
@@ -985,6 +1062,10 @@ Generates state
 
 state
 
+#### Defined in
+
+[random.ts:273](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L273)
+
 ___
 
 ### generateStreet
@@ -998,6 +1079,10 @@ Generates street
 `string`
 
 street
+
+#### Defined in
+
+[random.ts:265](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L265)
 
 ___
 
@@ -1013,6 +1098,10 @@ Generates street name
 
 street name
 
+#### Defined in
+
+[random.ts:249](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L249)
+
 ___
 
 ### generateStreetNumber
@@ -1026,6 +1115,10 @@ Generates street number
 `string`
 
 street number
+
+#### Defined in
+
+[random.ts:257](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L257)
 
 ___
 
@@ -1047,6 +1140,10 @@ Generates string
 
 string
 
+#### Defined in
+
+[random.ts:20](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L20)
+
 ___
 
 ### generateStringArray
@@ -1067,6 +1164,10 @@ Generates string array
 
 string array
 
+#### Defined in
+
+[random.ts:504](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L504)
+
 ___
 
 ### generateStringArrayObejct
@@ -1079,14 +1180,14 @@ Generates string array obejct
 
 ```ts
 const result = generateStringArrayObject(5);
-  console.log(result);
-  // {
-  //  '0': 'string',
-  //  '1': 'string',
-  //  '2': 'string',
-  //  '3': 'string',
-  //  '4': 'string'
-  // }
+		console.log(result);
+		// {
+		// 	'0': 'string',
+		// 	'1': 'string',
+		// 	'2': 'string',
+		// 	'3': 'string',
+		// 	'4': 'string'
+		// }
 ```
 
 #### Parameters
@@ -1100,6 +1201,10 @@ const result = generateStringArrayObject(5);
 `object`
 
 string array obejct
+
+#### Defined in
+
+[random.ts:659](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L659)
 
 ___
 
@@ -1121,6 +1226,10 @@ Generates text
 
 text
 
+#### Defined in
+
+[random.ts:438](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L438)
+
 ___
 
 ### generateTextArray
@@ -1141,13 +1250,17 @@ Generates text array
 
 text array
 
+#### Defined in
+
+[random.ts:596](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L596)
+
 ___
 
-### generateWords
+### generateWord
 
-▸ **generateWords**(`length`): `string`
+▸ **generateWord**(`length`): `string`
 
-Generates words
+Generates random word
 
 #### Parameters
 
@@ -1159,15 +1272,19 @@ Generates words
 
 `string`
 
-words
+word
+
+#### Defined in
+
+[random.ts:426](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L426)
 
 ___
 
-### generateWordsArray
+### generateWordArray
 
-▸ **generateWordsArray**(`length`): `string`[]
+▸ **generateWordArray**(`length`): `string`[]
 
-Generates words array
+Generates word array
 
 #### Parameters
 
@@ -1179,7 +1296,11 @@ Generates words array
 
 `string`[]
 
-words array
+word array
+
+#### Defined in
+
+[random.ts:583](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L583)
 
 ___
 
@@ -1194,3 +1315,7 @@ Generates zip code
 `string`
 
 zip code
+
+#### Defined in
+
+[random.ts:233](https://github.com/JosunLP/FriendlyHelper/blob/6164bbb/src/controller/random.ts#L233)
