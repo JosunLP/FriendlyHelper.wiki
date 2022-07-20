@@ -8,22 +8,22 @@ A Typescript-based standard library with handy little methods like GUID generati
 
 ### Constructors
 
-- [constructor](Helper.md#constructor)
+- [constructor](constructor)
 
 ### Properties
 
-- [color](Helper.md#color)
-- [email](Helper.md#email)
-- [encryption](Helper.md#encryption)
-- [file](Helper.md#file)
-- [general](Helper.md#general)
-- [guid](Helper.md#guid)
-- [image](Helper.md#image)
-- [info](Helper.md#info)
-- [number](Helper.md#number)
-- [random](Helper.md#random)
-- [string](Helper.md#string)
-- [typechecker](Helper.md#typechecker)
+- [color](color)
+- [email](email)
+- [encryption](encryption)
+- [file](file)
+- [general](general)
+- [guid](guid)
+- [image](image)
+- [info](info)
+- [number](number)
+- [random](random)
+- [string](string)
+- [typechecker](typechecker)
 
 ## Constructors
 
